@@ -6,3 +6,4 @@ Welcome to the resources wiki!
 ![NEO_Logo_RGB_Reverse_2021](https://github.com/iamwisedeveloper/resources/assets/160177219/b2c1ce45-2337-4ed7-8886-88132335c228)
 ![NEO_Logo_RGB_2021](https://github.com/iamwisedeveloper/resources/assets/160177219/1205596b-7ea8-45c7-adca-829c58660e84)
 ![NEO_Logo_CMYK_2021](https://github.com/iamwisedeveloper/resources/assets/160177219/471fbb3f-04d0-4560-bca7-2d1f871095b9)
+![image](https://github.com/iamwisedeveloper/resources/assets/160177219/8676399b-3a59-475d-a334-e96525286e16)
