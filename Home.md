@@ -7,3 +7,10 @@ Welcome to the resources wiki!
 ![NEO_Logo_RGB_2021](https://github.com/iamwisedeveloper/resources/assets/160177219/1205596b-7ea8-45c7-adca-829c58660e84)
 ![NEO_Logo_CMYK_2021](https://github.com/iamwisedeveloper/resources/assets/160177219/471fbb3f-04d0-4560-bca7-2d1f871095b9)
 ![image](https://github.com/iamwisedeveloper/resources/assets/160177219/8676399b-3a59-475d-a334-e96525286e16)
+
+
+
+![NEO_Logo_RGB_2021_Login](https://github.com/iamwisedeveloper/resources/assets/160177219/fef5f753-b90c-479c-9e3f-e625c0dbb8c5)
+![NEO_Logo_RGB_2021_Login1920Ratio](https://github.com/iamwisedeveloper/resources/assets/160177219/5b3ae3b4-1fc9-4baf-a3d0-6a66a903a021)
+![LoginBG](https://github.com/iamwisedeveloper/resources/assets/160177219/c1bb2bd4-8b2f-4064-8359-5e5dea11183c)
+![LoginBG1920ratio](https://github.com/iamwisedeveloper/resources/assets/160177219/e6eb3b42-19ad-4470-8949-be7f49bc43ce)
